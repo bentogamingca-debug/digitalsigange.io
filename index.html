@@ -57,41 +57,41 @@ var RATE_URLS = [
   {url:"https://open.er-api.com/v6/latest/USD", get:function(d){return d.rates.CAD}}
 ];
 
-/* Built-in backup list (Collectr trending, Nov 29 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
-   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4256 CAD, XE mid-market rate Nov 29 2026 08:05 UTC) */
+/* Built-in backup list (Collectr trending, Nov 30 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
+   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4264 CAD, XE mid-market rate Nov 30 2026 09:05 UTC) */
 var S="30th Celebration",IR="Illustration Rare",PR="Pikachu Rare",RAW=[
-[733015,"Monkey.D.Luffy (118)","The Dominance of God","SEC","OP18-118",29.81,18.28,158.47,1],
-[716226,"Galarian Meowth",S,IR,"141/128",4.12,0.17,4.33,1],
-[735318,"Vinsmoke Reiju (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","SR","OP12-063",8.38,8.38,0,1],
-[716228,"Maushold",S,IR,"146/128",7.57,0.74,10.86,1],
-[716219,"Moltres",S,IR,"130/128",3.76,-0.76,-16.72,1],
-[712892,"Nico Robin","The Dominance of God","SR","OP18-031",5.33,1.95,57.81,1],
-[652941,"Sabotage","Origins","Rare","156/298",11.35,-5.46,-32.49,1],
-[652821,"Defy (Foil)","Origins","Common","045/298",11.11,-0.53,-4.53,1],
-[735311,"Nami (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-006",16.55,16.55,0,1],
-[652801,"Falling Star","Origins","Rare","029/298",24.76,-9.11,-26.89,1],
-[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",50.84,12.16,31.44,1],
-[696686,"Hisuian Zorua",S,IR,"145/128",2.75,-0.26,-8.53,1],
-[732996,"Saint Gunko (084)","The Dominance of God","SR","OP18-084",4.01,-1.7,-29.75,1],
-[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",13.79,13.79,0,1],
-[721345,"Seraphine, Starry-Eyed Songstress","Radiance","Rare","151/167",0.21,0,0,1],
-[714360,"Alolan Meowth",S,IR,"139/128",4.05,-0.51,-11.25,1],
-[732976,"Mr.0 & Ms. All Sunday","The Dominance of God","SR","OP18-046",5.77,2.28,65.31,1],
-[696683,"Lapras",S,IR,"131/128",4.21,-0.09,-1.99,1],
-[652821,"Defy (Normal)","Origins","Common","045/298",3.09,-1.44,-31.76,1],
-[722905,"Realm of Death","Radiance","Epic","144/167",14.21,0.48,3.53,1],
-[716225,"Scraggy",S,IR,"140/128",1.27,0.01,1.14,1],
-[652898,"Thousand-Tailed Watcher","Origins","Rare","116/298",26.6,-5.37,-16.81,1],
-[722279,"Blade of the Exile","Radiance","Epic","150/167",14.71,-8.81,-37.45,1],
-[716220,"Articuno",S,IR,"132/128",3.71,0.1,2.77,1],
-[732985,"Saint Gunko (065)","The Dominance of God","SR","OP18-065",2.41,-1.68,-41.11,1],
-[735316,"Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB04-027",10.46,10.46,0,1],
-[716224,"Chandelure",S,IR,"137/128",1.33,-0.4,-23.14,1],
-[716221,"Zapdos",S,IR,"133/128",3.44,-0.29,-7.66,1],
-[732652,"Kai'Sa, Daughter of the Void","Riftbound x K/DA: Couture Collection","Showcase","003*/005",77.7,-35.55,-31.39,1],
-[722851,"Bedeviling Stranger","Radiance","Rare","107/167",1.11,0,0,1],
+[716218,"Alolan Exeggutor",S,IR,"129/128",1.4,0.06,4.26,1],
+[696683,"Lapras",S,IR,"131/128",4.21,0.16,3.87,1],
+[722845,"Ahri, Confident (SP)","Radiance","Showcase","SP1/005",31.74,-2.81,-8.13,1],
+[712892,"Nico Robin","The Dominance of God","SR","OP18-031",7.1,3,72.92,1],
+[732969,"Franky (034)","The Dominance of God","SR","OP18-034",1.4,0.06,4.26,1],
+[714360,"Alolan Meowth",S,IR,"139/128",4.07,0.09,2.15,1],
+[732976,"Mr.0 & Ms. All Sunday","The Dominance of God","SR","OP18-046",6.45,2.94,83.74,1],
+[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",49.24,-3.52,-6.68,1],
+[732961,"Nefeltari Vivi","The Dominance of God","SR","OP18-011",1.34,-0.17,-11.32,1],
+[732652,"Kai'Sa, Daughter of the Void","Riftbound x K/DA: Couture Collection","Showcase","003*/005",80.24,-23.04,-22.31,1],
+[716225,"Scraggy",S,IR,"140/128",1.44,-0.03,-1.94,1],
+[732653,"Evelynn, Agony's Embrace","Riftbound x K/DA: Couture Collection","Showcase","002*/005",81.31,-10.24,-11.19,1],
+[652821,"Defy (Normal)","Origins","Common","045/298",3.1,-0.93,-23.05,1],
+[652898,"Thousand-Tailed Watcher","Origins","Rare","116/298",28.41,-3.74,-11.62,1],
+[716219,"Moltres",S,IR,"130/128",3.82,-0.26,-6.29,1],
+[732655,"Packed Amphitheater","Riftbound x K/DA: Couture Collection","Showcase","005*/005",36.93,-12.97,-25.99,1],
+[735316,"Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB04-027",10.61,10.61,0,1],
+[716220,"Articuno",S,IR,"132/128",3.34,-0.17,-4.88,1],
+[732654,"Akali, Rogue Assassin","Riftbound x K/DA: Couture Collection","Showcase","004*/005",65.97,-9.61,-12.72,1],
+[733015,"Monkey.D.Luffy (118)","The Dominance of God","SEC","OP18-118",27.05,8.63,46.86,1],
+[716228,"Maushold",S,IR,"146/128",7.47,0.68,10.08,1],
+[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",13.31,13.31,0,1],
+[716226,"Galarian Meowth",S,IR,"141/128",3.84,-0.01,-0.37,1],
+[652821,"Defy (Foil)","Origins","Common","045/298",11.24,-0.31,-2.72,1],
+[722313,"Kai'Sa, Rebel (SP)","Radiance","Showcase","SP4/005",18.8,-2.47,-11.6,1],
+[716221,"Zapdos",S,IR,"133/128",3.62,0.29,8.55,1],
+[716224,"Chandelure",S,IR,"137/128",1.68,-0.03,-1.67,1],
+[732651,"Ahri, Nine-Tailed Fox","Riftbound x K/DA: Couture Collection","Showcase","001*/005",87.21,-4.49,-4.9,1],
+[732996,"Saint Gunko (084)","The Dominance of God","SR","OP18-084",4.52,-2.28,-33.54,1],
+[732985,"Saint Gunko (065)","The Dominance of God","SR","OP18-065",2.3,-1.58,-40.81,1],
 ].map(function(r){return{id:r[0],name:r[1],set:r[2],rarity:r[3],num:r[4],price:r[5],chg:r[6],pct:r[7],cad:r[8]}});
-var BACKUP_DATE = "Nov 29, 2026";   // date of the backup list above (shown when live data isn't available)
+var BACKUP_DATE = "Nov 30, 2026";   // date of the backup list above (shown when live data isn't available)
 
 var IMG = "https://public.getcollectr.com/public-assets/products/product_{id}.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata";
 

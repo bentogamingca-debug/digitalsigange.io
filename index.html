@@ -57,41 +57,41 @@ var RATE_URLS = [
   {url:"https://open.er-api.com/v6/latest/USD", get:function(d){return d.rates.CAD}}
 ];
 
-/* Built-in backup list (Collectr trending, Dec 9 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
-   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4244 CAD, XE mid-market rate Dec 9 2026 05:12 UTC) */
+/* Built-in backup list (Collectr trending, Dec 11 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
+   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4403 CAD, XE mid-market rate Dec 11 2026 07:08 UTC) */
 var S="30th Celebration",IR="Illustration Rare",PR="Pikachu Rare",RAW=[
-[732654,"Akali, Rogue Assassin","Riftbound x K/DA: Couture Collection","Showcase","004*/005",63.88,-1.18,-1.82,1],
-[652821,"Defy (Foil)","Origins","Common","045/298",8.19,-2.04,-19.92,1],
-[735311,"Nami (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-006",9.52,-5.57,-36.92,1],
-[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",9.49,-3.06,-24.4,1],
-[712892,"Nico Robin","The Dominance of God","SR","OP18-031",3.83,-4,-51.09,1],
-[652898,"Thousand-Tailed Watcher","Origins","Rare","116/298",23.09,-6.17,-21.08,1],
-[732652,"Kai'Sa, Daughter of the Void","Riftbound x K/DA: Couture Collection","Showcase","003*/005",83.37,2.11,2.59,1],
-[716219,"Moltres",S,IR,"130/128",3.58,-0.66,-15.49,1],
-[716224,"Chandelure",S,IR,"137/128",1.54,-0.23,-12.9,1],
-[732655,"Packed Amphitheater","Riftbound x K/DA: Couture Collection","Showcase","005*/005",36.71,0,0,1],
-[735318,"Vinsmoke Reiju (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","SR","OP12-063",6.45,-3.01,-31.78,1],
-[652821,"Defy (Normal)","Origins","Common","045/298",1.88,-1.13,-37.44,1],
-[716221,"Zapdos",S,IR,"133/128",3.02,-0.97,-24.29,1],
-[732653,"Evelynn, Agony's Embrace","Riftbound x K/DA: Couture Collection","Showcase","002*/005",85.07,1.84,2.21,1],
-[735316,"Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB04-027",7.98,-2.92,-26.8,1],
-[652801,"Falling Star","Origins","Rare","029/298",18.26,-8.18,-30.93,1],
-[713258,"Espeon ex","Mega Evolution Promos","Promo","108",43.52,-15.53,-26.3,1],
-[713256,"Pikachu ex","Mega Evolution Promos","Promo","109",27.73,-7.51,-21.3,1],
-[733015,"Monkey.D.Luffy (118)","The Dominance of God","SEC","OP18-118",16.17,-4.69,-22.47,1],
-[696683,"Lapras",S,IR,"131/128",4.05,-0.23,-5.33,1],
-[735319,"Perona (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","OP14-111",6.87,-3.23,-32.02,1],
-[716220,"Articuno",S,IR,"132/128",3.01,-0.88,-22.71,1],
-[652812,"Kai'Sa - Survivor","Origins","Epic","039/298",79.5,-1.24,-1.53,1],
-[735312,"Hina (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-025",1.25,-0.37,-22.81,1],
-[716225,"Scraggy",S,IR,"140/128",1.32,0.09,6.9,1],
-[735315,"Shirahoshi (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-052",4.67,-2.11,-31.09,1],
-[713257,"Pikachu ex","Mega Evolution Promos","Promo","107",27.29,-9.74,-26.31,1],
-[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",30.3,-16.67,-35.49,1],
-[732651,"Ahri, Nine-Tailed Fox","Riftbound x K/DA: Couture Collection","Showcase","001*/005",94.91,3.67,4.03,1],
-[713259,"Umbreon ex","Mega Evolution Promos","Promo","110",75.91,-20.03,-20.88,1],
+[714358,"Meowth",S,IR,"144/128",5.33,-0.36,-6.33,1],
+[713256,"Pikachu ex","Mega Evolution Promos","Promo","109",24.25,-12.72,-34.4,1],
+[735318,"Vinsmoke Reiju (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","SR","OP12-063",5.99,-2.91,-32.69,1],
+[652996,"Seal of Discord","Origins","Epic","204/298",19.2,-1.08,-5.33,1],
+[712892,"Nico Robin","The Dominance of God","SR","OP18-031",3.54,-2.2,-38.35,1],
+[685949,"Vex - Apathetic","Unleashed","Epic","150/219",33.37,-2,-5.66,1],
+[735311,"Nami (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-006",9.53,-4.75,-33.27,1],
+[652821,"Defy (Foil)","Origins","Common","045/298",7.92,-2.38,-23.08,1],
+[714360,"Alolan Meowth",S,IR,"139/128",3.69,-0.26,-6.57,1],
+[653018,"Salvage (Normal)","Origins","Uncommon","224/298",2.15,-1.96,-47.72,1],
+[716220,"Articuno",S,IR,"132/128",2.65,-1.71,-39.27,1],
+[722851,"Bedeviling Stranger","Radiance","Rare","107/167",1.18,-0.27,-18.81,1],
+[696683,"Lapras",S,IR,"131/128",3.74,-0.78,-17.2,1],
+[713259,"Umbreon ex","Mega Evolution Promos","Promo","110",69.15,-21.86,-24.02,1],
+[652898,"Thousand-Tailed Watcher","Origins","Rare","116/298",21.43,-6.73,-23.89,1],
+[735319,"Perona (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","OP14-111",6.8,-3.47,-33.8,1],
+[716219,"Moltres",S,IR,"130/128",3.74,-0.3,-7.47,1],
+[717605,"Mew ex",S,"Special Illustration Rare","152/128",100.3,2.25,2.29,1],
+[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",27.61,-10.44,-27.44,1],
+[735316,"Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB04-027",8.02,-2.55,-24.11,1],
+[735320,"Jewelry Bonney (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","SEC","OP12-118",4.22,-1.31,-23.7,1],
+[716221,"Zapdos",S,IR,"133/128",2.84,-1.12,-28.36,1],
+[653018,"Salvage (Foil)","Origins","Uncommon","224/298",5.66,-1.77,-23.84,1],
+[735315,"Shirahoshi (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-052",4.72,-1.69,-26.29,1],
+[652821,"Defy (Normal)","Origins","Common","045/298",1.44,-1.14,-44.13,1],
+[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",8.99,-2.98,-24.91,1],
+[716224,"Chandelure",S,IR,"137/128",1.66,0.16,10.58,1],
+[652812,"Kai'Sa - Survivor","Origins","Epic","039/298",78.84,-2.79,-3.42,1],
+[652801,"Falling Star","Origins","Rare","029/298",17.64,-8.09,-31.45,1],
+[735314,"Rebecca (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-048",1.37,0.09,6.74,1],
 ].map(function(r){return{id:r[0],name:r[1],set:r[2],rarity:r[3],num:r[4],price:r[5],chg:r[6],pct:r[7],cad:r[8]}});
-var BACKUP_DATE = "Dec 9, 2026";   // date of the backup list above (shown when live data isn't available)
+var BACKUP_DATE = "Dec 11, 2026";   // date of the backup list above (shown when live data isn't available)
 
 var IMG = "https://public.getcollectr.com/public-assets/products/product_{id}.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata";
 

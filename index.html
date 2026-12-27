@@ -57,41 +57,41 @@ var RATE_URLS = [
   {url:"https://open.er-api.com/v6/latest/USD", get:function(d){return d.rates.CAD}}
 ];
 
-/* Built-in backup list (Collectr trending, Dec 26 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
-   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4347 CAD, XE mid-market rate Dec 25 2026 08:16 UTC) */
+/* Built-in backup list (Collectr trending, Dec 27 2026 - first 10 of each category 3/68/89, shuffled) - shown instantly on load and kept if the live pull fails.
+   Row: [id, name, set, rarity, num, price CAD, change CAD, change %, 1 = already CAD]  (all categories converted at 1 USD = 1.4342 CAD, XE mid-market rate Dec 26 2026 16:17 UTC) */
 var S="30th Celebration",IR="Illustration Rare",PR="Pikachu Rare",RAW=[
-[722881,"High Note (Foil)","Radiance","Common","048/167",0.33,0,0,1],
-[716228,"Maushold",S,IR,"146/128",6.51,0.59,9.93,1],
-[713256,"Pikachu ex","Mega Evolution Promos","Promo","109",23.56,1.43,6.49,1],
-[722881,"High Note (Normal)","Radiance","Common","048/167",0.07,-0.01,-16.67,1],
-[733599,"Benn.Beckman (Illustration Box.10)","One Piece Promotion Cards","R","OP16-012",1.61,-1.1,-40.74,1],
-[716219,"Moltres",S,IR,"130/128",2.88,0.09,3.08,1],
-[733594,"Vinsmoke Sanji (Illustration Box Vol.9)","One Piece Promotion Cards","R","OP10-063",2.98,-2.53,-45.83,1],
-[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",7.09,0.13,1.86,1],
-[722874,"Fanfare (Foil)","Radiance","Common","047/167",0.23,-0.03,-11.11,1],
-[696685,"Lycanroc",S,IR,"138/128",1.32,0.2,17.95,1],
-[716221,"Zapdos",S,IR,"133/128",2.73,0.24,9.83,1],
-[735316,"Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB04-027",5.14,-1.13,-18.08,1],
-[723433,"Strigian Oracle (Normal)","Radiance","Common","053/167",0.1,0,0,1],
-[716226,"Galarian Meowth",S,IR,"141/128",3.64,0.92,33.68,1],
-[735311,"Nami (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-006",6.9,0,0,1],
-[722874,"Fanfare (Normal)","Radiance","Common","047/167",0.09,0,0,1],
-[723433,"Strigian Oracle (Foil)","Radiance","Common","053/167",0.23,-0.06,-20,1],
-[735318,"Vinsmoke Reiju (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","SR","OP12-063",3.6,-0.49,-11.93,1],
-[733586,"Charlotte Pudding (Illustration Box Vol.9)","One Piece Promotion Cards","C","EB04-034",1.23,-1.39,-53.01,1],
-[722883,"Hunting Dog (Normal)","Radiance","Common","119/167",0.13,0,0,1],
-[722844,"Evelynn, Agony's Embrace","Radiance","Rare","153/167",0.13,-0.03,-18.18,1],
-[714360,"Alolan Meowth",S,IR,"139/128",3.11,0.67,27.65,1],
-[737234,"Akali, Rogue Assassin","Riftbound Promotional Cards","Promo","139a/166",29.78,-1.08,-3.49,1],
-[696683,"Lapras",S,IR,"131/128",3.3,0.27,9,1],
-[722883,"Hunting Dog (Foil)","Radiance","Common","119/167",0.33,0.03,9.52,1],
-[716220,"Articuno",S,IR,"132/128",2.98,0.33,12.43,1],
-[733600,"Shanks (Illustration Box Vol.10)","One Piece Promotion Cards","C","OP16-006",0.92,-0.72,-43.86,1],
-[716224,"Chandelure",S,IR,"137/128",1.42,0.11,8.79,1],
-[733015,"Monkey.D.Luffy (118)","The Dominance of God","SEC","OP18-118",9.76,-2.15,-18.07,1],
-[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",17.8,-6.33,-26.22,1],
+[733015,"Monkey.D.Luffy (118)","The Dominance of God","SEC","OP18-118",9.94,-1.94,-16.3,1],
+[716227,"Gholdengo",S,IR,"142/128",1.36,0.17,14.46,1],
+[722919,"The Empyrean (Foil)","Radiance","Uncommon","060/167",6.14,-1.81,-22.74,1],
+[716218,"Alolan Exeggutor",S,IR,"129/128",1.35,-0.07,-5.05,1],
+[735311,"Nami (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","R","EB03-006",7.1,0.32,4.65,1],
+[716221,"Zapdos",S,IR,"133/128",3.01,0.19,6.6,1],
+[652801,"Falling Star","Origins","Rare","029/298",21.66,-0.16,-0.72,1],
+[733586,"Charlotte Pudding (Illustration Box Vol.9)","One Piece Promotion Cards","C","EB04-034",1.29,-1.12,-46.43,1],
+[722318,"Mordekaiser, Dominating","Radiance","Epic","137/167",25.41,0.13,0.51,1],
+[696685,"Lycanroc",S,IR,"138/128",1.39,0.29,25.97,1],
+[733599,"Benn.Beckman (Illustration Box.10)","One Piece Promotion Cards","R","OP16-012",1.45,-1,-40.94,1],
+[712891,"Saint Shamrock","The Dominance of God","SEC","OP18-119",18.77,-2.77,-12.85,1],
+[721337,"Kai'Sa, Rebel","Radiance","Rare","063/167",0.24,0.04,21.43,1],
+[652812,"Kai'Sa - Survivor","Origins","Epic","039/298",69.98,-2.93,-4.01,1],
+[716219,"Moltres",S,IR,"130/128",3.17,-0.1,-3.07,1],
+[652898,"Thousand-Tailed Watcher","Origins","Rare","116/298",22.62,-0.46,-1.99,1],
+[737234,"Akali, Rogue Assassin","Riftbound Promotional Cards","Promo","139a/166",29.04,-2.08,-6.68,1],
+[653094,"Kai'Sa - Daughter of the Void (Signature)","Origins","Showcase","299*/298",5491.06,-134.1,-2.38,1],
+[722919,"The Empyrean (Normal)","Radiance","Uncommon","060/167",0.22,0.03,15.38,1],
+[725863,"Nami (061)","Extra Booster: One Piece Heroine's Edition Vol. 2","SEC","EB05-061",5.58,0.29,5.42,1],
+[733600,"Shanks (Illustration Box Vol.10)","One Piece Promotion Cards","C","OP16-006",0.98,-0.62,-38.74,1],
+[716228,"Maushold",S,IR,"146/128",6.71,-0.14,-2.09,1],
+[716220,"Articuno",S,IR,"132/128",3.28,0.5,18.04,1],
+[714360,"Alolan Meowth",S,IR,"139/128",3.01,0.24,8.81,1],
+[717621,"Kommo-o",S,IR,"143/128",1.18,-0.2,-14.58,1],
+[722844,"Evelynn, Agony's Embrace","Radiance","Rare","153/167",0.14,-0.01,-9.09,1],
+[735317,"Nico Robin (Gift Collection -ONE PIECE Heroines- Set)","One Piece Promotion Cards","PR","P-111",7.11,-0.2,-2.75,1],
+[712892,"Nico Robin","The Dominance of God","SR","OP18-031",2.38,-0.65,-21.33,1],
+[733594,"Vinsmoke Sanji (Illustration Box Vol.9)","One Piece Promotion Cards","R","OP10-063",3.26,-1.81,-35.69,1],
+[696683,"Lapras",S,IR,"131/128",3.41,0.32,10.19,1],
 ].map(function(r){return{id:r[0],name:r[1],set:r[2],rarity:r[3],num:r[4],price:r[5],chg:r[6],pct:r[7],cad:r[8]}});
-var BACKUP_DATE = "Dec 26, 2026";   // date of the backup list above (shown when live data isn't available)
+var BACKUP_DATE = "Dec 27, 2026";   // date of the backup list above (shown when live data isn't available)
 
 var IMG = "https://public.getcollectr.com/public-assets/products/product_{id}.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata";
 
